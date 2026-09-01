@@ -1,3 +1,4 @@
+AI ENGINEERING PROJECT
 # 🎨 Центр Красок - AI Telegram Бот
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
